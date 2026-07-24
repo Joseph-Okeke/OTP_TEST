@@ -1,2 +1,6 @@
-print("hello world \nHello world")
-print("joe" + " " + "hello")
+import random
+
+
+while True:
+    x = random.randint()
+    print(x)
